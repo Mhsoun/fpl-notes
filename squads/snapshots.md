@@ -1,5 +1,9 @@
 # Dated squad snapshots
 
+## 14 November 2026 — GW11 user-provided screenshot
+
+The displayed squad, selling prices, XI, armbands and bench order are recorded in [GW11](../weeks/GW11.md). The later suggested Tavernier-for-O'Shea selection is a proposal, not a confirmed submission. Earlier snapshots below are preserved.
+
 These snapshots are independent historical proposals. Differences between them do not prove completed transfers. Source IDs and status definitions are in [the source register](../SOURCES_AND_LIMITATIONS.md).
 
 ## A. Early construction — August onward

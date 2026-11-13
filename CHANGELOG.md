@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-11-14 — GW11 evidence and review
+
+- Recorded the owner-provided squad screenshot, selling prices, budget and unused transfers, including the conflicting Groß selling price.
+- Preserved the withdrawn transfer proposal and the revised no-transfer, Tavernier-for-O'Shea lineup as proposals rather than completed actions.
+
 ## 2026-11-06 — Initial public repository import
 
 - Imported and expanded the previously prepared 14-file football-project archive into 19 files.

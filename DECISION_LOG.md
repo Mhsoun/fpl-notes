@@ -28,5 +28,7 @@ All dates are in 2026. Evidence labels are defined in [SOURCES_AND_LIMITATIONS.m
 | 5 Nov | GW10 | Start De Cuyper/Barcola over Dasilva/Manzambi; Haaland C, Gabriel VC; save transfer, no chip | ASSISTANT-PROPOSAL | S07 |
 | 6 Nov | Documentation | Publish the football archive to public Mhsoun/fpl-notes | Explicit owner authorization; repository import | Current request |
 | 6 Nov | GW10 | Owner requested locking the discussed lineup; reloaded account showed Haaland C, Gabriel VC, Manzambi/O’Shea/Dasilva bench and zero GW10 transfers | ACCOUNT-VERIFIED pre-deadline selection; editable until deadline; outcomes UNKNOWN | Current discussion and FPL Pick Team page |
+| 13–14 Nov | GW11 | Owner reports two unused transfers and £0.4m; screenshot shows actual 15, selling prices and 4-3-3; owner wants a substantial points case before transfers | USER-REPORTED / USER-PROVIDED SCREENSHOT; transfer and lineup changes not confirmed | [GW11](weeks/GW11.md) |
+| 14 Nov | GW11 | Withdraw Rudoni/Vušković proposal; recommend no transfer for now and propose Tavernier for O'Shea, Haaland C and Groß VC | ASSISTANT-PROPOSAL; screenshot still shows O'Shea starting | [GW11](weeks/GW11.md) |
 
 See [squad snapshots](squads/snapshots.md) for full available proposed rosters and [chip history](strategy/chips.md) for activation uncertainty.
