@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-20 — GW11 deadline review
+
+- Appended Manzambi's return, the revised proposed lineup, transfer comparison and preliminary GW12 captain discussion. Account changes and outcomes remain unverified.
+
 ## 2026-11-14 — GW11 evidence and review
 
 - Recorded the owner-provided squad screenshot, selling prices, budget and unused transfers, including the conflicting Groß selling price.
