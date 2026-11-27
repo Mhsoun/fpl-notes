@@ -1,5 +1,9 @@
 # Dated squad snapshots
 
+## 27 November 2026 — GW12 Pick Team screenshot
+
+The owner’s [GW12 screenshot](../weeks/GW12.md#27-november--pre-deadline-pick-team-screenshot) shows Wirtz in the XI, Groß as captain and Isak as vice-captain. Dasilva is ahead of O'Shea on the displayed bench. Their suggested swap remains a proposal.
+
 ## 14 November 2026 — GW11 user-provided screenshot
 
 The displayed squad, selling prices, XI, armbands and bench order are recorded in [GW11](../weeks/GW11.md). The later suggested Tavernier-for-O'Shea selection is a proposal, not a confirmed submission. Earlier snapshots below are preserved.
