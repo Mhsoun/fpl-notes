@@ -9,5 +9,7 @@ credentials*.json
 screenshots/private/
 exports/private/
 chat-exports/private/
+# Keep generated working copies local. Reviewed workbooks go in weeks/.
+/outputs/
 .DS_Store
 Thumbs.db

@@ -1,6 +1,6 @@
 # Sources, evidence and limitations
 
-Compiled on **6 November 2026**. This is a reconstruction of available football-project material, not a verbatim export of every chat, an independently audited sports dataset, or an official FPL transaction history.
+The **6 November 2026** import reconstructed the football discussions listed below. Later reviews include dated user reports, screenshots, signed-in FPL checks and public FPL data. Each check establishes only what the source showed at the time. Archive links to live feeds can return newer figures.
 
 ## Source register
 
@@ -20,6 +20,7 @@ No shareable original-chat URLs are available in this import; none have been inv
 
 ## Evidence labels
 
+- **ACCOUNT-VERIFIED** means an FPL account page or official entry record showed the stated information on the recorded date. Saved teams can change before the deadline. Live scores remain provisional until FPL completes scoring.
 - **USER-REPORTED:** the user explicitly reports an action or outcome. Reliable as a record of what the user said; not automatically an independent account verification.
 - **USER-INTENT:** the user requests, prefers, proposes or considers a choice. It may later be revised.
 - **ASSISTANT-PROPOSAL:** an earlier assistant recommendation or projected lineup. Not a completed transaction.
@@ -37,9 +38,11 @@ A 16 October assistant recommendation put Isak first on the bench. The recovered
 
 An assistant said Muharemović → De Cuyper was completed and Haaland Triple Captain was used. Direct user confirmation was not recovered. The user did explicitly report using Bench Boost in the 25 October discussion. Wildcard intent is clear; activation and the final submitted 15 are not independently established.
 
+**30 December 2026 update.** [Official entry history](https://fantasy.premierleague.com/api/entry/7711691/history/) resolves [all four first-half chip activations](strategy/chips.md). Chip history alone does not establish a specific transfer or a full deadline XI.
+
 ### Latest squad versus older drafts
 
-The 30 October afternoon wildcard draft included Van Dijk, Maatsen and Kudus and was previously valued at about £101.4m. Later recommendations instead included Van Hecke, De Cuyper and Groß. Preserve those as separate snapshots; do not infer the transactions that connected them. The 5 November recommendation is the latest recovered recommendation, not a live team read.
+The 30 October afternoon wildcard draft included Van Dijk, Maatsen and Kudus and was previously valued at about £101.4m. Later recommendations included Van Hecke, De Cuyper and Groß. The 5 November recommendation was the last recovered at import. See [dated snapshots](squads/snapshots.md) for subsequent proposals and account checks. Do not infer the transactions connecting them.
 
 ### Other limits
 

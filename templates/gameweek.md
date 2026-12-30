@@ -40,9 +40,12 @@
 
 ## Options and decision
 
-| Option | Cost / hit | Expected benefit | Minutes/fixture risk | Source date |
-| --- | --- | --- | --- | --- |
-| | | | | |
+Before the deadline, record the XI and captain you would pick with zero transfers. Compare each extra move against keeping that player. Include the owner's named alternative in the same squad so other changes do not distort the comparison.
+
+| Transfer plan | Bank / free transfers left / hit | Expected XI gain this week after hits | Expected XI gain over planned weeks | What could change the choice? | Forecast source and date |
+| --- | --- | --- | --- | --- | --- |
+| Roll transfers | | 0 | 0 | | |
+| | | | | | |
 
 Decision status: PROPOSED / USER-ACCEPTED / USER-REPORTED-SUBMITTED / ACCOUNT-VERIFIED.
 
@@ -76,6 +79,7 @@ Reason for acting now or waiting:
 - Actual substitutions:
 - Bench points and no-chip counterfactual:
 - Overall/Venditos rank and source:
+- Actual points gained or lost against the recorded no-transfer XI and named alternative, after hits and autosubs. Revisit at the end of the planned weeks. Record whether the minutes or role differed from the forecast.
 - What the forecast got right/wrong:
 - New evidence for next week:
 

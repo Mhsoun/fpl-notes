@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-30 — GW12–19 archive update
+
+- Added the GW12 result and GW13–17 reviews, including the comparison of four GW15 transfers with keeping the squad.
+- Recorded the GW18 Free Hit, player probabilities and provisional 105 points. The final score and ranks still need confirmation.
+- Separated the restored GW19 squad from the proposed transfers and lineup. Added the [692-player workbook](weeks/GW19-player-review.xlsx), five-week comparison and two deadline reminders.
+- Updated the squad snapshots, chip history, player preferences and gameweek template.
+
 ## 2026-11-20 — GW11 deadline review
 
 - Appended Manzambi's return, the revised proposed lineup, transfer comparison and preliminary GW12 captain discussion. Account changes and outcomes remain unverified.
